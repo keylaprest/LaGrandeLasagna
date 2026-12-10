@@ -2,29 +2,43 @@
 <html lang="es">
 
 <head>
-   
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>𖠁 La Grande Lasagna 𖠁</title>
 
-    
+   
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cormorant+SC:wght@500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 
-    
+   
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tu CSS -->
     <link rel="stylesheet" href="./css/estilos.css">
+
+    
+    <script>
+        alert("¡Benvenuti a La Grande Lasagna! Bienvenido a mi receta.");
+    </script>
 
 </head>
 
 <body>
 
+    
+    <button id="btn-inclusivo" class="btn btn-warning btn-inclusivo" type="button" onclick="modoInclusivo()">
+        Modo inclusivo
+    </button>
 
+
+    
     <header class="header">
 
         <div class="header__logo">
-            <a href="#inicio"> 𖠁 </a>
+            <a href="#inicio">𖠁</a>
         </div>
 
         <div class="header__titulo">
@@ -32,35 +46,103 @@
             <p class="subtitulo">Tra sapori, tradizione e cultura italiana</p>
         </div>
 
-        
         <nav class="redes" aria-label="Redes sociales">
-    <a href="https://wa.me/" target="_blank" aria-label="WhatsApp">
-        <img src="./imagenes/whatsapp.jpg" alt="WhatsApp">
-    </a>
-    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
-        <img src="./imagenes/facebook.jpg" alt="Facebook">
-    </a>
-    <a href="https://instagram.com" target="_blank" aria-label="Instagram">
-        <img src="./imagenes/instagram.jpg" alt="Instagram">
-    </a>
-    <a href="https://youtube.com" target="_blank" aria-label="YouTube">
-        <img src="./imagenes/youtube.jpg" alt="YouTube">
-    </a>
-         </nav>   
+            <a href="https://wa.me/" target="_blank" aria-label="WhatsApp">
+                <img src="./imagenes/whatsapp.jpg" alt="WhatsApp">
+            </a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                <img src="./imagenes/facebook.jpg" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                <img src="./imagenes/instagram.jpg" alt="Instagram">
+            </a>
+            <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                <img src="./imagenes/youtube.jpg" alt="YouTube">
+            </a>
+        </nav>
 
     </header>
 
+
+    
     <nav class="menu" aria-label="Otras recetas similares">
-    <a href="https://ricette.donnamoderna.com/lasagne-alla-ferrarese" target="_blank">Lasagne alla Ferrarese</a>
-    <a href="https://www.directoalpaladar.com/recetas-de-pasta/vincisgrassi-lasana-que-solo-puedes-probar-provincia-italiana-marcas-siguiendo-nuestra-receta" target="_blank">Lasagne Vincisgrassi</a>
-    <a href="https://www.tasteatlas.com/lasagne-radicchio-e-salsiccia" target="_blank">Lasagne al Radicchio</a>
-    <a href="https://www.giallozafferano.es/recetas/lasagne-alla-norma.html" target="_blank">Lasagne alla Norma</a>
-</nav>
+        <a href="https://ricette.donnamoderna.com/lasagne-alla-ferrarese" target="_blank">Lasagne alla Ferrarese</a>
+        <a href="https://www.directoalpaladar.com/recetas-de-pasta/vincisgrassi-lasana-que-solo-puedes-probar-provincia-italiana-marcas-siguiendo-nuestra-receta" target="_blank">Lasagne Vincisgrassi</a>
+        <a href="https://www.tasteatlas.com/lasagne-radicchio-e-salsiccia" target="_blank">Lasagne al Radicchio</a>
+        <a href="https://www.giallozafferano.es/recetas/lasagne-alla-norma.html" target="_blank">Lasagne alla Norma</a>
+    </nav>
 
 
     <main id="inicio">
 
+       
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>¡Benvenuti!</strong> Esta receta se hace mejor con tiempo y paciencia.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+        </div>
 
+
+        
+        <section class="seccion" id="galeria">
+
+            <h2>Galleria</h2>
+
+            <div id="carruselLasagna" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carruselLasagna" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
+                    <button type="button" data-bs-target="#carruselLasagna" data-bs-slide-to="1" aria-label="Foto 2"></button>
+                    <button type="button" data-bs-target="#carruselLasagna" data-bs-slide-to="2" aria-label="Foto 3"></button>
+                    <button type="button" data-bs-target="#carruselLasagna" data-bs-slide-to="3" aria-label="Foto 4"></button>
+                </div>
+
+                <div class="carousel-inner rounded-4">
+
+                    <div class="carousel-item active" data-bs-interval="4000">
+                        <img src="https://www.boxofficepro.com/wp-content/uploads/2024/04/O_f2840_0210_comp_v005.1112.jpg" class="d-block w-100" alt="Lasagna alla bolognese">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>𖠁</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="4000">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr2eWgAdXYT2f_QsQmOUbRQMSq-JIcxLloVDGwJInk0g&s=10" class="d-block w-100" alt="Pizza napoletana">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>𖠁 𖠁</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="4000">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf-WB4jD_drBrDGhpnspwVzlN6kl7xp25PT6uP8_reBw&s=10" class="d-block w-100" alt="Spaghetti alla carbonara">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>𖠁 𖠁 𖠁</h5>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item" data-bs-interval="4000">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs2WTUFnf2PASTguQrC19-mYsFGYta9g6TAyCCvhzx5g&s=10" class="d-block w-100" alt="Ravioli">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>𖠁 𖠁 𖠁 𖠁</h5>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselLasagna" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselLasagna" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+       
         <section class="seccion" id="introduccion">
 
             <p>La lasagna es uno de los platos más conocidos de la gastronomía italiana. Sus capas de pasta, ragù, bechamel y queso forman una combinación que se convirtió en un clásico dentro y fuera de Italia.</p>
@@ -75,6 +157,7 @@
         </section>
 
 
+       
         <section class="seccion" id="historia">
 
             <h2>Un viaggio in Italia</h2>
@@ -101,131 +184,191 @@
         </section>
 
 
-        <section class="seccion" id="ingredientes">
+        
+        <div class="maqueta">
 
-            <h2>Gli ingredienti</h2>
-            <h3>¿Qué necesitamos?</h3>
-            <p class="centrado">Para preparar una lasagna tradicional podemos utilizar:</p>
+            <div class="maqueta__principal">
 
-            <ul class="ingredientes">
-                <li>Láminas de pasta para lasagna</li>
-                <li>Carne picada</li>
-                <li>Tomate triturado o salsa de tomate</li>
-                <li>Cebolla</li>
-                <li>Zanahoria</li>
-                <li>Apio</li>
-                <li>Leche</li>
-                <li>Manteca</li>
-                <li>Harina</li>
-                <li>Queso parmesano</li>
-                <li>Aceite de oliva</li>
-                <li>Sal</li>
-                <li>Pimienta</li>
-                <li>Nuez moscada</li>
-            </ul>
+                <!-- INGREDIENTES -->
+                <section class="seccion" id="ingredientes">
 
-            <h3>Los tres protagonistas</h3>
-            <p class="centrado">La lasagna se construye principalmente a partir de tres preparaciones:</p>
+                    <h2>Gli ingredienti</h2>
+                    <h3>¿Qué necesitamos?</h3>
 
-            <div class="tarjetas">
-                <article class="tarjeta">
-                    <h4>La pasta</h4>
-                    <p>Forma las capas.</p>
-                </article>
+                    
+                    <div class="datos-receta">
+                        <span class="badge rounded-pill dato">⏱ 2 horas</span>
+                        <span class="badge rounded-pill dato">🍽 6 porciones</span>
+                        <span class="badge rounded-pill dato">🇮🇹 Cocina italiana</span>
+                    </div>
 
-                <article class="tarjeta">
-                    <h4>El ragù</h4>
-                    <p>Una salsa de carne cocinada lentamente con vegetales y tomate.</p>
-                </article>
+                    <!-- Bootstrap: barra de progreso -->
+                    <div class="progress barra-dificultad" role="progressbar" aria-label="Dificultad" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 60%">Dificultad media</div>
+                    </div>
 
-                <article class="tarjeta">
-                    <h4>La bechamel</h4>
-                    <p>Una salsa cremosa preparada con leche, manteca y harina.</p>
-                </article>
+                    <p class="centrado">Para preparar una lasagna tradicional podemos utilizar:</p>
+
+                    <ul class="ingredientes">
+                        <li>Láminas de pasta para lasagna</li>
+                        <li>Carne picada</li>
+                        <li>Tomate triturado o salsa de tomate</li>
+                        <li>Cebolla</li>
+                        <li>Zanahoria</li>
+                        <li>Apio</li>
+                        <li>Leche</li>
+                        <li>Manteca</li>
+                        <li>Harina</li>
+                        <li>Queso parmesano</li>
+                        <li>Aceite de oliva</li>
+                        <li>Sal</li>
+                        <li>Pimienta</li>
+                        <li>Nuez moscada</li>
+                    </ul>
+
+                    <div class="centrado mb-3">
+                        <button type="button" class="btn btn-secondary" onclick="copiarIngredientes()">
+                            Copiar lista de ingredientes
+                        </button>
+                    </div>
+
+                    <h3>Los tres protagonistas</h3>
+                    <p class="centrado">La lasagna se construye principalmente a partir de tres preparaciones:</p>
+
+                    <div class="tarjetas">
+                        <article class="tarjeta">
+                            <h4>La pasta</h4>
+                            <p>Forma las capas.</p>
+                        </article>
+
+                        <article class="tarjeta">
+                            <h4>El ragù</h4>
+                            <p>Una salsa de carne cocinada lentamente con vegetales y tomate.</p>
+                        </article>
+
+                        <article class="tarjeta">
+                            <h4>La bechamel</h4>
+                            <p>Una salsa cremosa preparada con leche, manteca y harina.</p>
+                        </article>
+                    </div>
+
+                    <p class="centrado">Juntas forman la combinación característica de la lasagna.</p>
+
+                </section>
+
+
+                
+                <section class="seccion" id="paciencia">
+
+                    <h2>Il segreto è la pazienza</h2>
+                    <h3>El secreto está en la paciencia</h3>
+
+                    <p>Una buena lasagna necesita tiempo. El ragù puede cocinarse lentamente para desarrollar más sabor, mientras que la bechamel debe alcanzar una textura cremosa y suave.</p>
+
+                    <p>Después llega el momento de construir las capas, cubrirlas con queso y llevarlas al horno hasta conseguir una superficie dorada.</p>
+
+                    <p>No se trata solamente de cocinar todos los ingredientes, ya que <strong>cada parte necesita su propio tiempo</strong>.</p>
+
+                </section>
+
+
+                
+                <section class="seccion" id="receta">
+
+                    <h2>Come si prepara?</h2>
+                    <h3>Ahora sí, la receta paso a paso</h3>
+
+                    <ol class="pasos">
+                        <li>
+                            <div>
+                                <h4>Preparar el ragù</h4>
+                                <p>Cocinamos la cebolla, la zanahoria y el apio con aceite de oliva. Agregamos la carne picada y cocinamos hasta que esté dorada. Luego incorporamos el tomate y dejamos cocinar a fuego lento.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div>
+                                <h4>Preparar la bechamel</h4>
+                                <p>Derretimos la manteca y agregamos la harina. Incorporamos la leche poco a poco mientras mezclamos para evitar grumos. Condimentamos con sal, pimienta y nuez moscada.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div>
+                                <h4>Formar las capas</h4>
+                                <p>En una fuente colocamos una capa de salsa y luego una pasta. Agregamos ragù, bechamel y queso. Repetimos el proceso hasta completar la fuente.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div>
+                                <h4>Al forno!</h4>
+                                <p>Llevamos la lasagna al horno hasta que la pasta esté cocida y la superficie quede dorada y gratinada.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div>
+                                <h4>A tavola!</h4>
+                                <p>Dejamos reposar unos minutos, cortamos y servimos.</p>
+                            </div>
+                        </li>
+                    </ol>
+
+                    <div class="garfield">
+                        <img src="./imagenes/garfield2.gif" alt="Garfield comiendo lasagna">
+                        <p>Garfield aprueba esta receta.</p>
+                    </div>
+
+                </section>
+
+
+                
+                <div class="fotos">
+                    <figure class="foto">
+                        <img src="./imagenes/lasaña1.jpg" alt="Lasagna lista para servir">
+                    </figure>
+                    <figure class="foto">
+                        <img src="./imagenes/lasaña2.jfif" alt="Capas de lasagna">
+                    </figure>
+                </div>
+
             </div>
 
-            <p class="centrado">Juntas forman la combinación característica de la lasagna.</p>
 
-        </section>
+        
+            <aside class="seccion maqueta__lateral">
 
+                <div class="videos">
+                    <iframe class="video"
+                        src="https://www.youtube.com/embed/EnpwxRg9zgc?si=BGU4Ueq7iNrIMX7z"
+                        title="Video de lasagna 1"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
 
-        <section class="seccion" id="paciencia">
+                <div class="videos">
+                    <iframe class="video"
+                        src="https://www.youtube.com/embed/Dbvjr8P4p5I"
+                        title="Video de lasagna 2"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
 
-            <h2>Il segreto è la pazienza</h2>
-            <h3>El secreto está en la paciencia</h3>
+                <div class="videos">
+                    <iframe class="video"
+                        src="https://www.youtube.com/embed/7fgEaNMjVpE"
+                        title="Video de lasagna 3"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                </div>
 
-            <p>Una buena lasagna necesita tiempo. El ragù puede cocinarse lentamente para desarrollar más sabor, mientras que la bechamel debe alcanzar una textura cremosa y suave.</p>
+            </aside>
 
-            <p>Después llega el momento de construir las capas, cubrirlas con queso y llevarlas al horno hasta conseguir una superficie dorada.</p>
-
-            <p>No se trata solamente de cocinar todos los ingredientes, ya que <strong>cada parte necesita su propio tiempo</strong>.</p>
-
-        </section>
-
-
-        <section class="seccion" id="receta">
-
-            <h2>Come si prepara?</h2>
-            <h3>Ahora sí, la receta paso a paso</h3>
-
-            <ol class="pasos">
-                <li>
-                    <div>
-                        <h4>Preparar el ragù</h4>
-                        <p>Cocinamos la cebolla, la zanahoria y el apio con aceite de oliva. Agregamos la carne picada y cocinamos hasta que esté dorada. Luego incorporamos el tomate y dejamos cocinar a fuego lento.</p>
-                    </div>
-                </li>
-
-                <li>
-                    <div>
-                        <h4>Preparar la bechamel</h4>
-                        <p>Derretimos la manteca y agregamos la harina. Incorporamos la leche poco a poco mientras mezclamos para evitar grumos. Condimentamos con sal, pimienta y nuez moscada.</p>
-                    </div>
-                </li>
-
-                <li>
-                    <div>
-                        <h4>Formar las capas</h4>
-                        <p>En una fuente colocamos una capa de salsa y luego una pasta. Agregamos ragù, bechamel y queso. Repetimos el proceso hasta completar la fuente.</p>
-                    </div>
-                </li>
-
-                <li>
-                    <div>
-                        <h4>Al forno!</h4>
-                        <p>Llevamos la lasagna al horno hasta que la pasta esté cocida y la superficie quede dorada y gratinada.</p>
-                    </div>
-                </li>
-
-                <li>
-                    <div>
-                        <h4>A tavola!</h4>
-                        <p>Dejamos reposar unos minutos, cortamos y servimos.</p>
-                    </div>
-                </li>
-            </ol>
-
-            <!-- Garfield: si no te gusta, borrá este div completo -->
-            <div class="garfield">
-                <img src="./imagenes/garfield2.gif" alt="Garfield comiendo lasagna">
-                <p>Garfield aprueba esta receta.</p>
-            </div>
-
-        </section>
-
-
-        <section class="seccion" id="video">
-
-            <h2>Miralo en YouTube</h2>
-
-            <iframe class="video"
-                src="https://www.youtube.com/embed/EnpwxRg9zgc?si=BGU4Ueq7iNrIMX7z"
-                title="Reproductor de YouTube"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
-
-        </section>
+        </div>
 
 
         <section class="seccion" id="sabores">
@@ -234,37 +377,133 @@
             <h3>La lasagna es solo el comienzo</h3>
             <p class="centrado">La gastronomía italiana está formada por una enorme variedad de platos, y cada región tiene sus propias especialidades.</p>
 
-            <div class="platos">
+           
+            <div class="row g-4 mt-2">
 
-                <article class="plato">
-                    <img src="./imagenes/pizzanapoletana.jfif" alt="Pizza napoletana">
-                    <h4>Pizza Napoletana</h4>
-                    <p>Una de las preparaciones más famosas de Nápoles, reconocida por su masa suave y sus bordes característicos.</p>
-                </article>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <article class="card card-receta h-100">
+                        <img src="./imagenes/pizzanapoletana.jfif" class="card-img-top" alt="Pizza napoletana">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Pizza Napoletana</h4>
+                            <p class="card-text">Una de las preparaciones más famosas de Nápoles, reconocida por su masa suave y sus bordes característicos.</p>
+                            <a href="https://www.google.com/search?q=receta+pizza+napolitana" target="_blank" class="btn btn-warning mt-auto">Ir a la receta</a>
+                        </div>
+                    </article>
+                </div>
 
-                <article class="plato">
-                    <img src="./imagenes/spaghettiallacarbonara.jfif" alt="Spaghetti alla carbonara">
-                    <h4>Spaghetti alla Carbonara</h4>
-                    <p>Un clásico de Roma preparado tradicionalmente con pasta, huevo, queso y guanciale.</p>
-                </article>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <article class="card card-receta h-100">
+                        <img src="./imagenes/spaghettiallacarbonara.jfif" class="card-img-top" alt="Spaghetti alla carbonara">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Spaghetti alla Carbonara</h4>
+                            <p class="card-text">Un clásico de Roma preparado tradicionalmente con pasta, huevo, queso y guanciale.</p>
+                            <a href="https://www.google.com/search?q=receta+spaghetti+carbonara" target="_blank" class="btn btn-warning mt-auto">Ir a la receta</a>
+                        </div>
+                    </article>
+                </div>
 
-                <article class="plato">
-                    <img src="./imagenes/ravioli.jfif" alt="Ravioli">
-                    <h4>Ravioli</h4>
-                    <p>Pasta rellena que puede prepararse con diferentes ingredientes y acompañarse con distintas salsas.</p>
-                </article>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <article class="card card-receta h-100">
+                        <img src="./imagenes/ravioli.jfif" class="card-img-top" alt="Ravioli">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Ravioli</h4>
+                            <p class="card-text">Pasta rellena que puede prepararse con diferentes ingredientes y acompañarse con distintas salsas.</p>
+                            <a href="https://www.google.com/search?q=receta+ravioli" target="_blank" class="btn btn-warning mt-auto">Ir a la receta</a>
+                        </div>
+                    </article>
+                </div>
 
-                <article class="plato">
-                    <img src="./imagenes/risotto.jfif" alt="Risotto">
-                    <h4>Risotto</h4>
-                    <p>Un plato de arroz cremoso que puede prepararse con distintos ingredientes según la receta y la región.</p>
-                </article>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <article class="card card-receta h-100">
+                        <img src="./imagenes/risotto.jfif" class="card-img-top" alt="Risotto">
+                        <div class="card-body d-flex flex-column">
+                            <h4 class="card-title">Risotto</h4>
+                            <p class="card-text">Un plato de arroz cremoso que puede prepararse con distintos ingredientes según la receta y la región.</p>
+                            <a href="https://www.google.com/search?q=receta+risotto" target="_blank" class="btn btn-warning mt-auto">Ir a la receta</a>
+                        </div>
+                    </article>
+                </div>
 
             </div>
 
         </section>
 
 
+      
+        <section class="seccion" id="preguntas">
+
+            <h2>Domande frequenti</h2>
+
+            <div class="accordion" id="faq">
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                            ¿Cuánto tarda en hacerse una lasagna?
+                        </button>
+                    </div>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+                        <div class="accordion-body">
+                            El ragù se cocina lentamente, así que contá con unas 2 horas entre la salsa, el armado y el horno.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                            ¿Se puede hacer con otro queso?
+                        </button>
+                    </div>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body">
+                            Sí. El parmesano es el clásico, pero también podés usar mozzarella para que quede más cremosa.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                            ¿Se puede guardar en la heladera?
+                        </button>
+                    </div>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq">
+                        <div class="accordion-body">
+                            Sí, dura unos 3 días en la heladera bien tapada y se puede recalentar en el horno.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="centrado mt-4">
+                <button type="button" class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#consejo">
+                    Consejo del chef
+                </button>
+            </div>
+
+            <div class="modal fade" id="consejo" tabindex="-1" aria-labelledby="consejoTitulo" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-4" id="consejoTitulo">Consejo del chef</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="modal-body">
+                            Dejá reposar la lasagna 10 minutos antes de cortarla: las capas se asientan y las porciones salen perfectas.
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        
         <section class="seccion seccion--final" id="cierre">
 
             <blockquote class="frasefinal">
@@ -280,13 +519,16 @@
 
         </section>
 
+
+        
         <section class="seccion" id="contacto">
-    <div class="enlaces">
-        <a href="contactos.html">Contactos</a>
-    </div>
-</section>
+            <div class="enlaces">
+                <a href="contactos.html">Contactos</a>
+            </div>
+        </section>
 
 
+        
         <section class="seccion" id="mas-lasagnas">
 
             <h3 class="veamosmastiposdelasagna">Veamos más tipos de lasagna...</h3>
@@ -303,38 +545,122 @@
     </main>
 
 
-   
+    
     <footer class="footer">
 
         <div class="footer__caja footer__mapa">
-    <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.755801670208!2d-58.36733658947246!3d-34.63561087282951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a334b6925e5473%3A0x1ca5b2748858b40d!2sEstadio%20Alberto%20J.%20Armando%20La%20Bombonera!5e0!3m2!1ses-419!2sar!4v1794090004278!5m2!1ses-419!2sar"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"></iframe>
-</div>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.755801670208!2d-58.36733658947246!3d-34.63561087282951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a334b6925e5473%3A0x1ca5b2748858b40d!2sEstadio%20Alberto%20J.%20Armando%20La%20Bombonera!5e0!3m2!1ses-419!2sar!4v1794090004278!5m2!1ses-419!2sar"
+                title="Mapa de mi barrio"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
 
         <nav class="redes" aria-label="Redes sociales">
-    <a href="https://wa.me/" target="_blank" aria-label="WhatsApp">
-        <img src="./imagenes/whatsapp.jpg" alt="WhatsApp">
-    </a>
-    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
-        <img src="./imagenes/facebook.jpg" alt="Facebook">
-    </a>
-    <a href="https://instagram.com" target="_blank" aria-label="Instagram">
-        <img src="./imagenes/instagram.jpg" alt="Instagram">
-    </a>
-    <a href="https://youtube.com" target="_blank" aria-label="YouTube">
-        <img src="./imagenes/youtube.jpg" alt="YouTube">
-    </a>
-</nav>
+            <a href="https://wa.me/" target="_blank" aria-label="WhatsApp">
+                <img src="./imagenes/whatsapp.jpg" alt="WhatsApp">
+            </a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                <img src="./imagenes/facebook.jpg" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                <img src="./imagenes/instagram.jpg" alt="Instagram">
+            </a>
+            <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                <img src="./imagenes/youtube.jpg" alt="YouTube">
+            </a>
+        </nav>
 
+        
         <div class="footer__caja">
-    <small>Presentado Romero, Keyla</small>
-    <small>presentadokeyla@gmail.com</small>
-    <small>Potrero Digital · 2026</small>
-</div>
+            <button type="button" class="btn btn-warning" onclick="datosCreador()">
+                Datos del creador
+            </button>
+        </div>
 
     </footer>
+
+
+    
+    <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+        <div id="toastCopiado" class="toast toast-lasagna" role="status" aria-live="polite" aria-atomic="true" data-bs-delay="2500">
+            <div class="d-flex align-items-center">
+                <div class="toast-body">¡Lista de ingredientes copiada!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+            </div>
+        </div>
+    </div>
+
+  
+    <button id="btn-subir" class="btn btn-warning btn-subir" type="button" onclick="subir()" aria-label="Volver arriba">↑</button>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    
+    <script>
+
+        
+        function modoInclusivo() {
+            document.body.classList.toggle("modo-oscuro");
+
+            var boton = document.getElementById("btn-inclusivo");
+
+            if (document.body.classList.contains("modo-oscuro")) {
+                boton.textContent = "Modo normal";
+            } else {
+                boton.textContent = "Modo inclusivo";
+            }
+        }
+
+        
+        function datosCreador() {
+            alert(
+                "Datos del creador\n\n" +
+                "Nombre: Presentado Romero, Keyla\n" +
+                "Mail: presentadokeyla@gmail.com\n" +
+                "Curso: Potrero Digital · 2026"
+            );
+        }
+
+        
+        function copiarIngredientes() {
+            var items = document.querySelectorAll(".ingredientes li");
+            var lista = "Ingredientes de la lasagna:\n";
+
+            items.forEach(function (item) {
+                lista += "- " + item.textContent + "\n";
+            });
+
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(lista);
+            }
+
+            if (window.bootstrap) {
+                var toast = new bootstrap.Toast(document.getElementById("toastCopiado"));
+                toast.show();
+            }
+        }
+
+        
+        function subir() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        
+        window.addEventListener("scroll", function () {
+            var boton = document.getElementById("btn-subir");
+
+            if (window.scrollY > 400) {
+                boton.style.display = "block";
+            } else {
+                boton.style.display = "none";
+            }
+        });
+
+    </script>
 
 </body>
 
